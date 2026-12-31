@@ -37,6 +37,8 @@ a,button{font:700 1.1rem 'Cormorant Garamond',serif;background:var(--red);color:
 h1{animation:glow 4s ease-in-out infinite alternate}
 @keyframes glow{to{text-shadow:0 0 18px #e7b85499}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal{display:none}}
+section:first-of-type{--arch:min(14rem,50vw - 1rem);padding-top:1.2rem;border-radius:var(--arch) var(--arch) 1rem 1rem}
+section:first-of-type .photo{border-radius:calc(var(--arch) - 1.2rem - 1px) calc(var(--arch) - 1.2rem - 1px) 1rem 1rem}
 </style>
 <noscript><style>#gate,#garba,#qr{display:none!important}section{opacity:1!important;transform:none!important}.photo img{filter:none!important;transform:none!important}</style></noscript>
 </head>
